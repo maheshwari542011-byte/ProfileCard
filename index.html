@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Profile Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Meet Our Team</h1>
+        <p>Get to know our talented team members</p>
+    </header>
+
+    <section class="profile-container">
+
+        <!-- Profile Card 1 -->
+        <div class="profile-card">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300"
+                 alt="Maheswari profile">
+
+            <h2>Maheswari</h2>
+            <p class="description">
+                AI and Data Science student interested in
+                learning new technologies.
+            </p>
+
+            <div class="skills">
+                <span>Python</span>
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+
+            <button onclick="viewProfile(0)">View Profile</button>
+            <p class="profile-info" id="info0"></p>
+        </div>
+
+        <!-- Profile Card 2 -->
+        <div class="profile-card">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=300"
+                 alt="Ayesha profile">
+
+            <h2>Ayesha</h2>
+            <p class="description">
+                Creative learner who enjoys designing
+                websites and exploring new ideas.
+            </p>
+
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <button onclick="viewProfile(1)">View Profile</button>
+            <p class="profile-info" id="info1"></p>
+        </div>
+
+        <!-- Profile Card 3 -->
+        <div class="profile-card">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300"
+                 alt="Prasanna profile">
+
+            <h2>Prasanna</h2>
+            <p class="description">
+                Technology enthusiast interested in
+                programming and problem solving.
+            </p>
+
+            <div class="skills">
+                <span>C</span>
+                <span>Python</span>
+                <span>Java</span>
+            </div>
+
+            <button onclick="viewProfile(2)">View Profile</button>
+            <p class="profile-info" id="info2"></p>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
